@@ -71,7 +71,7 @@ export const ListCartItems = () => {
 
           <div className="flex justify-between pt-2 font-semibold text-lg text-gray-700">
             <span>Total to pay:</span>
-            <span className="underline">
+            <span className="text-gray-700">
               ${totalDiscountedPrice.toFixed(2)}
             </span>
           </div>
